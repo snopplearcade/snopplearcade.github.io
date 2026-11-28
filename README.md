@@ -1,1 +1,1 @@
-# snopplearcade.github.io
+# Snopple
