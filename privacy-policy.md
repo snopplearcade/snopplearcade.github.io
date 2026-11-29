@@ -1,4 +1,4 @@
-# Snopple privacy policy (draft for Play Console)
+# Snopple privacy policy
 
 > Replace the bracketed contact/date fields before publishing. The policy must be hosted at a
 > public URL and linked from the Play listing and the in-app "About ads & privacy" dialog.
