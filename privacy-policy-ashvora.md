@@ -29,7 +29,7 @@ policies:
 Ashvora uses Google's User Messaging Platform (UMP) to ask for consent where required (for example
 the EEA/UK). If you decline, ad requests are not made and the game remains fully playable with
 every level, theme, daily challenge and reward available without ads. If consent is required and
-the consent form cannot be shown, Snopple also makes no ad requests.
+the consent form cannot be shown, Ashvora also makes no ad requests.
 
 You can revisit consent choices through **Settings → Privacy options** when that option is
 required in your region.
@@ -42,7 +42,7 @@ not use child-directed ad treatment.
 ## Sharing
 
 Share cards are images generated on your device. They are written to the app cache and handed to
-the Android share sheet only when you tap **Share card**. Snopple does not upload them.
+the Android share sheet only when you tap **Share card**. Ashvora does not upload them.
 
 ## Contact
 
