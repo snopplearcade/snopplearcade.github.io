@@ -58,7 +58,7 @@ Because Ashvora has no user accounts or developer-managed user database, we do n
 
 ## 5. Children's Privacy
 
-Ashvora is intended for players aged **13 and older** and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through any third-party service in the Game, please contact us at `[YOUR_SUPPORT_EMAIL]`, and we will assist you promptly.
+Ashvora is intended for players aged **13 and older** and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through any third-party service in the Game, please contact us at `son.padiri9@gmail.com`, and we will assist you promptly.
 
 ---
 
