@@ -1,4 +1,4 @@
-# Privacy Policy Template — Kerbline: Street Formula Racing
+# Privacy Policy — Kerbline: Street Formula Racing
 
 ---
 
